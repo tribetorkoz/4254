@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b0d10;
+    font-family: 'Cairo', system-ui, sans-serif;
+  }
+}
+
+.font-tactical {
+  font-family: 'Chakra Petch', 'Cairo', sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp dark outer stroke for minimal HUD legibility over bright muzzle/LED areas */
+.hud-shadow {
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.92),
+    0 2px 10px rgba(0, 0, 0, 0.72);
+}
+
+/* Custom hairline crosshairs with zero blur filters over WebGL */
+.reticle-tick {
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.65);
+}
+
+/* Focus ring */
+button:focus-visible {
+  outline: 2px solid #e5a93c;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

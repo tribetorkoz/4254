@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Tactical Range",
+  "description": "Photorealistic 3D first-person tactical shooting range and drone intercept experience featuring rigged AKS-74U animations, real PBR reflections, volumetric lighting, shell casing physics, and downloadable project ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
